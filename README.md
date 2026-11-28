@@ -1,35 +1,21 @@
 
 # Salon Business Analytics
 
-## About the Project
-
-Salon Business Analytics is a Python project that studies salon business data.
-
-It helps us understand customer visits, popular services, revenue, and customer retention.
+A Python project to study salon business data.
 
 **Note:** All data used in this project is simulated. It is not real salon data.
 
 ## Project Goals
 
-- Study salon business performance.
+- Study salon appointments.
 - Find popular services.
-- Understand customer visits and retention.
-- Analyse revenue and no show rates.
-- Compare groups using A/B testing.
-- Study business changes using DiD analysis.
-- Make better decisions using data.
+- Analyse revenue and customer retention.
+- Calculate no-show rates.
+- Perform A/B testing.
+- Compare business results using DiD.
+- Understand the results and suggest improvements.
 
-## How It Works
-
-1. Load data from CSV files.
-2. Clean the data.
-3. Study customers, appointments, and revenue.
-4. Create graphs.
-5. Perform A/B testing.
-6. Perform DiD analysis.
-7. Understand the results.
-
-## Technologies Used
+## Tools Used
 
 - Python
 - Pandas
@@ -43,70 +29,58 @@ It helps us understand customer visits, popular services, revenue, and customer 
 
 | File | Purpose |
 |---|---|
-| `salon_analysis.ipynb` | Complete analysis notebook |
-| `main.py` | Creates DiD trend graphs |
-| `pretrend_test.py` | Checks pre intervention trends |
-| `did_estimation.py` | Calculates DiD results |
-| `srm_test.py` | Checks group sizes |
-| `segment_analysis.py` | Studies customer groups |
-| `experiment_design.md` | Explains the A/B test plan |
-| `decision_memo.md` | Gives business recommendations |
+| `salon_analysis.ipynb` | Complete data analysis |
+| `experiment_design.md` | A/B test plan |
+| `decision_memo.md` | Final business decision |
 | `appointments_raw.csv` | Original appointment data |
 | `appointments_cleaned.csv` | Cleaned appointment data |
-| `ab_experiment.csv` | A/B testing data |
-| `historical_did_weekly.csv` | Weekly DiD data |
+| `ab_experiment.csv` | A/B test data |
+| `historical_did_weekly.csv` | Weekly business data |
 
-## Main Analysis
+## Analysis Performed
 
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Customer Retention
-- Revenue Analysis
-- Data Visualisation
-- A/B Testing
-- Sample Ratio Mismatch (SRM) Test
-- Customer Segment Analysis
-- Difference-in-Differences (DiD)
-- Pre Trend Testing
+1. Data cleaning
+2. Basic data analysis
+3. Customer retention analysis
+4. Revenue analysis
+5. A/B testing
+6. Sample size calculation
+7. Confidence intervals
+8. Regression adjustment
+9. Randomisation and SRM checks
+10. Customer segment analysis
+11. Difference-in-Differences
+12. Pre-trend testing
+13. Data visualisation
 
-## How to Run the Project
+## Key Results
 
-### 1. Install Libraries
+- Total appointments: 300,000.
+- Customer retention: 85.85%.
+- A/B test retention improvement: 5.05 percentage points.
+- Revenue per visit increased by ₹59.13.
+- No significant change in no-show rate was found.
+- DiD showed positive changes in retention and revenue.
+
+## Limitations
+
+- All data is simulated.
+- Only 22 outlets are used in DiD.
+- Some customer IDs are missing.
+- Results may differ with real business data.
+
+## How to Run
+
+Install the libraries:
 
 ```bash
 pip install pandas numpy matplotlib scipy statsmodels
 ```
 
-### 2. Run the Python Files
+Open `salon_analysis.ipynb` in Jupyter Notebook and run all cells.
 
-```bash
-python main.py
-python pretrend_test.py
-python did_estimation.py
-python srm_test.py
-python segment_analysis.py
-```
+## Final Recommendation
 
-### 3. Run the Notebook
+**GO WITH MONITORING**
 
-Open `salon_analysis.ipynb` in Jupyter Notebook or VS Code and run the cells.
-
-## Key Results
-
-The simulated data showed:
-
-- Facial generated the highest revenue.
-- Customer retention was 85.85% among identifiable customers with completed appointments.
-- The Treatment group had better retention and revenue in the A/B test.
-- The DiD analysis showed positive changes in retention and revenue.
-- The DiD analysis also showed a lower no show rate.
-
-These results are based on simulated data, not a real salon business.
-
-## Project Limitations
-
-- The data is simulated.
-- A/B testing and DiD use separate datasets.
-- Results may be different in a real business.
-- Statistical results should be interpreted carefully.
-  
+The results look positive in the simulated data. A real-world test is needed before making a final business decision.
