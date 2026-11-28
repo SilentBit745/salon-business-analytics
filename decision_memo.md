@@ -1,35 +1,53 @@
+# Salon Business Analytics
+## Business Decision Memo
 
-# Business Decision Memo
+**Decision: GO WITH MONITORING**
 
-## Project
-Salon Experiment & Causal Analysis
+### 1. Business Objective
 
-## Objective
-To check whether the new business initiative improves customer retention and business performance.
+Evaluate whether the proposed business strategy improves customer retention and revenue without increasing the no-show rate.
 
-## Key Findings
+### 2. Key Findings
 
-- Overall customer retention improved by 5.05 percentage points in the A/B test.
+**A/B Experiment (24,000 simulated participants)**
+
+- Customer retention improved by 5.05 percentage points.
 - Revenue per visit increased by ₹59.13.
-- No-show rate decreased slightly, but the difference was not significant.
-- No sample ratio mismatch was detected.
-- All analysed customer segments showed improved retention.
-- DiD analysis showed positive retention and revenue effects and a lower no-show rate.
+- No significant change in the no-show rate was detected.
+- Randomisation checks found no sample ratio mismatch or significant imbalance in measured baseline characteristics.
 
-## Recommendation: GO WITH MONITORING
+**Difference-in-Differences Analysis (22 simulated outlets)**
 
-The simulated A/B test supports continuing the initiative because retention and revenue improved significantly.
+- Retention improvement: 3.31 percentage points.
+- Revenue improvement: ₹77.71 per visit.
+- No-show rate reduction: 1.98 percentage points.
 
-However, the business should monitor revenue, no-shows and customer retention before making a real-world decision.
+**Additional Checks**
 
-## Limitations
+- Pre-trend tests supported the assumption for retention and revenue, but the no-show result was borderline.
+- Regression adjustment produced a similar retention estimate (+5.031 percentage points), but did not improve precision.
 
-- All data is simulated.
-- The A/B test and DiD datasets are separate.
+### 3. Risks and Limitations
+
+- All datasets are synthetic and do not represent actual salon customers.
+- Unmeasured factors such as promotions, seasonality, staffing and competitor activity may affect results.
 - Only 22 outlets were included in the DiD analysis.
-- Parallel trends cannot be proven by a statistical test.
-- Results may differ in a real salon business.
+- Parallel trends cannot be proven.
+- Missing customer IDs may affect retention estimates.
+- Segment-level results are exploratory.
 
-## Final Conclusion
+### 4. Recommendation
 
-The analysis suggests that the initiative can improve salon business performance. More real-world testing is recommended before full implementation.
+The simulated A/B results support a positive retention and revenue effect. However, the results are not sufficient to justify an immediate real-world rollout.
+
+The recommendation is to proceed with a controlled pilot and monitor performance.
+
+### 5. Recommended Next Steps
+
+1. Run a real-world controlled experiment.
+2. Track customer retention, revenue per visit and no-show rate.
+3. Monitor seasonal demand, promotions and staffing changes.
+4. Collect complete customer and outlet-level data.
+5. Review results before expanding the strategy.
+
+**Final Decision: GO WITH MONITORING — validate the findings through real business data before a full rollout.**
