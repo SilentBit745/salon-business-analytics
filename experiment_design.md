@@ -1,142 +1,135 @@
 # Salon Business Analytics
-## A/B Experiment Design Document
+## A/B Experiment Design
 
-### 1. Business Objective
+### 1. Business Goal
 
-The objective is to evaluate whether a new salon business strategy improves customer retention and revenue without increasing the no-show rate.
+To check if a new salon idea increases customer retention and revenue without increasing no-shows.
 
-The experiment will compare two groups:
+We will compare two groups:
 
-- **Control Group:** Continues the existing business strategy.
-- **Treatment Group:** Receives the proposed new strategy.
+- **Control Group:** Uses the old business strategy.
+- **Treatment Group:** Uses the new business strategy.
 
 ### 2. Hypotheses
 
-**Primary Metric: Customer Retention**
+**Main Metric: Customer Retention**
 
-- H0: Customer retention is the same in both groups.
-- H1: Customer retention is different between the two groups.
+- H0: Retention is the same in both groups.
+- H1: Retention is different in both groups.
 
-**Secondary Metric: Revenue per Visit**
+**Second Metric: Revenue per Visit**
 
-- H0: Average revenue per visit is the same in both groups.
-- H1: Average revenue per visit is different between the two groups.
+- H0: Revenue is the same in both groups.
+- H1: Revenue is different in both groups.
 
-**Guardrail Metric: No-Show Rate**
+**Safety Metric: No-Show Rate**
 
-- H0: The no-show rate is the same in both groups.
-- H1: The no-show rate is different between the two groups.
+- H0: No-show rates are the same.
+- H1: No-show rates are different.
 
-### 3. Experiment Design
+### 3. Experiment Plan
 
-- Allocation: 50% Control and 50% Treatment.
-- Random assignment: Customers should be randomly assigned.
-- Primary metric: 30-day customer retention.
-- Secondary metric: Revenue per visit.
-- Guardrail metric: No-show rate.
-- Follow-up period: 30 days per participant.
+- 50% Control and 50% Treatment.
+- Customers are assigned randomly.
+- Main metric: 30-day retention.
+- Second metric: Revenue per visit.
+- Safety metric: No-show rate.
+- Follow-up: 30 days per customer.
 
-The customer should remain in the originally assigned group throughout the experiment.
+Customers will stay in their original groups during the test.
 
-### 4. Sample Size and Power Analysis
+### 4. Sample Size Calculation
 
-The sample size calculation uses these assumptions:
+The calculation uses:
 
-- Baseline retention: 41.56%.
+- Starting retention: 41.56%.
 - Expected retention: 46.56%.
-- Minimum detectable effect: 5 percentage points.
+- Expected improvement: 5 percentage points.
 - Significance level: 5%.
-- Statistical power: 80%.
-- Allocation ratio: 1:1.
+- Power: 80%.
+- Group ratio: 50:50.
 
-The estimated sample size is:
+Required sample:
 
-- Control: 1,546 participants.
-- Treatment: 1,546 participants.
-- Total: 3,092 participants.
+- Control: 1,546 customers.
+- Treatment: 1,546 customers.
+- Total: 3,092 customers.
 
-The simulated A/B dataset contains 24,000 participants, with 12,000 in each group.
-
-This is larger than the calculated requirement for the planned retention effect.
+Our simulated dataset has 24,000 customers, with 12,000 in each group.
 
 ### 5. Experiment Duration
 
-Each participant requires a 30-day follow-up period.
+Each customer needs 30 days of follow-up.
 
-The total experiment duration depends on the participant recruitment rate.
+The total time depends on how quickly customers join the experiment. The exact time cannot be calculated without this information.
 
-Since the recruitment rate is not available, the exact recruitment duration cannot be calculated.
+### 6. Data Checks
 
-### 6. Data Quality Checks
+We will:
 
-The following checks should be performed:
+- Check missing and duplicate data.
+- Count customers in both groups.
+- Check Sample Ratio Mismatch (SRM).
+- Compare customer details.
+- Check random assignment.
+- Make sure results are measured in the same way.
 
-- Check for missing values and duplicate records.
-- Verify the number of participants in each group.
-- Check for Sample Ratio Mismatch (SRM).
-- Compare baseline customer characteristics.
-- Check whether randomisation was properly performed.
-- Ensure that outcome measurements are consistent.
+### 7. Data Analysis
 
-### 7. Statistical Analysis Plan
+We will:
 
-The analysis will include:
-
-1. Calculate retention, revenue per visit and no-show rates for both groups.
-2. Calculate the difference between treatment and control.
+1. Calculate retention, revenue and no-show rates.
+2. Compare both groups.
 3. Calculate 95% confidence intervals.
-4. Perform statistical tests using a 5% significance level.
-5. Check randomisation balance and SRM.
-6. Perform exploratory customer segment analysis.
-7. Use regression adjustment with pre-treatment customer characteristics as a robustness check.
+4. Perform statistical tests.
+5. Check randomisation and SRM.
+6. Compare different customer groups.
+7. Use regression to check the results again.
 
-The primary analysis will follow the original group assignments.
+The analysis will use the groups customers were first assigned to.
 
 ### 8. Decision Rules
 
-**GO:**
-Retention improves significantly, revenue does not show meaningful harm, and the no-show rate does not show meaningful deterioration.
+**GO:** Results show improvement without serious harm.
 
-**NO-GO:**
-The treatment causes a meaningful deterioration in the primary metric or guardrail metrics.
+**NO-GO:** The new strategy causes a clear problem.
 
-**EXTEND:**
-Results are unclear, sample size is insufficient, or more observations are needed.
+**EXTEND:** More data or testing time is needed.
 
-Business decisions should consider both statistical significance and practical importance.
+Both the size of the improvement and statistical results will be considered.
 
-### 9. Potential Confounders
+### 9. Possible Problems
 
-Factors that may affect salon performance include:
+Results may be affected by:
 
-- Seasonality and festivals.
-- Discounts and promotional campaigns.
-- Changes in service prices.
-- Stylist availability and experience.
-- Differences in customer behaviour.
-- Local demand and competitor activity.
-- Differences in service mix.
+- Festivals and seasons.
+- Discounts and offers.
+- Price changes.
+- Staff changes.
+- Customer behaviour.
+- Competitors.
+- Changes in popular services.
 
-These factors should be measured and monitored wherever possible.
+These factors should be checked during the experiment.
 
 ### 10. Assumptions and Limitations
 
-- Random assignment is properly implemented.
-- Customer outcomes are measured consistently.
-- Customers do not significantly influence each other's treatment.
-- The 30-day retention measure is suitable for evaluating the strategy.
-- Missing customer information may affect retention calculations.
-- Unmeasured factors may still influence the results.
-- The power calculation assumes the stated baseline rate and detectable effect.
+- Customers are assigned randomly.
+- Results are measured equally.
+- One customer's treatment does not affect another.
+- The 30-day retention measure is suitable.
+- Some customer IDs are missing.
+- Other unknown factors may affect results.
+- Sample size depends on the planning assumptions.
 
-The available datasets are synthetic. The results cannot establish actual business performance.
+All project data is simulated, not real salon data. Therefore, results do not prove actual business performance.
 
 ### 11. Final Recommendation
 
-The simulated experiment shows a positive retention and revenue effect.
+The simulated results show better retention and revenue.
 
-However, regression adjustment did not improve precision, and the DiD parallel trends assumption requires caution.
+However, more real-world testing is needed. Regression adjustment did not improve accuracy, and the DiD results need careful checking.
 
-A controlled real-world pilot is recommended before a full business rollout.
+A small real-world test is recommended before a full launch.
 
 **Final Decision: GO WITH MONITORING.**
