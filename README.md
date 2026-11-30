@@ -1,19 +1,33 @@
-
 # Salon Business Analytics
 
-A Python project to study salon business data.
+A Python project to analyse salon business data and understand business performance.
 
 **Note:** All data used in this project is simulated. It is not real salon data.
 
-## Project Goals
+## What Is This Project Used For?
 
-- Study salon appointments.
-- Find popular services.
-- Analyse revenue and customer retention.
-- Calculate no-show rates.
-- Perform A/B testing.
-- Compare business results using DiD.
-- Understand the results and suggest improvements.
+This project helps to:
+
+- Understand customer visits.
+- Find popular salon services.
+- Check customer retention.
+- Calculate total revenue.
+- Find no-show rates.
+- Test new business ideas.
+- Compare business results.
+- Support better business decisions.
+
+## How It Works
+
+1. **Load Data:** Read salon data from CSV files.
+2. **Clean Data:** Check missing values and remove duplicate records.
+3. **Analyse Data:** Study appointments, customers, services and revenue.
+4. **A/B Testing:** Compare a control group with a treatment group.
+5. **Statistical Testing:** Check results using tests and confidence intervals.
+6. **Customer Analysis:** Compare results across different customer groups.
+7. **DiD Analysis:** Compare business changes between treatment and control outlets.
+8. **Visualisation:** Create graphs to understand the results.
+9. **Final Decision:** Suggest whether to continue, stop or monitor the business change.
 
 ## Tools Used
 
@@ -40,18 +54,19 @@ A Python project to study salon business data.
 ## Analysis Performed
 
 1. Data cleaning
-2. Basic data analysis
-3. Customer retention analysis
-4. Revenue analysis
-5. A/B testing
-6. Sample size calculation
-7. Confidence intervals
-8. Regression adjustment
-9. Randomisation and SRM checks
-10. Customer segment analysis
-11. Difference-in-Differences
-12. Pre-trend testing
-13. Data visualisation
+2. Customer retention analysis
+3. Revenue analysis
+4. Service analysis
+5. No-show rate analysis
+6. A/B testing
+7. Sample size calculation
+8. Confidence intervals
+9. Regression adjustment
+10. Randomisation and SRM checks
+11. Customer segment analysis
+12. Difference-in-Differences
+13. Pre-trend testing
+14. Data visualisation
 
 ## Key Results
 
@@ -65,22 +80,13 @@ A Python project to study salon business data.
 ## Limitations
 
 - All data is simulated.
-- Only 22 outlets are used in DiD.
 - Some customer IDs are missing.
+- Only 22 outlets are used in DiD.
 - Results may differ with real business data.
 
 ## How to Run
 
-Install the libraries:
+**Step 1:** Install the required libraries.
 
 ```bash
 pip install pandas numpy matplotlib scipy statsmodels
-```
-
-Open `salon_analysis.ipynb` in Jupyter Notebook and run all cells.
-
-## Final Recommendation
-
-**GO WITH MONITORING**
-
-The results look positive in the simulated data. A real-world test is needed before making a final business decision.
