@@ -39,7 +39,7 @@ This project helps to:
 - Statsmodels
 - Jupyter Notebook
 
-## Main Project Files
+## Main Files
 
 | File | Purpose |
 |---|---|
