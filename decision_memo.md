@@ -5,7 +5,7 @@
 
 ### 1. Project Goal
 
-To check if a new business idea improves customer retention and revenue without increasing no-shows.
+To check if a new business idea improves customer retention and revenue without increasing no shows.
 
 ### 2. Key Results
 
@@ -24,8 +24,8 @@ To check if a new business idea improves customer retention and revenue without 
 
 **Other Checks**
 
-- Retention and revenue passed the pre-trend tests.
-- No-show results were close to the limit.
+- Retention and revenue passed the pre trend tests.
+- No show results were close to the limit.
 - Regression analysis showed similar results but did not improve accuracy.
 
 ### 3. Problems and Limitations
@@ -44,10 +44,10 @@ First, test the idea in real salons and monitor the results.
 
 ### 5. Next Steps
 
-1. Run a real-world test.
+1. Run a real world test.
 2. Track retention, revenue and no-show rates.
 3. Check offers, seasons and staff changes.
 4. Collect complete data.
 5. Review results before expanding.
 
-**Final Decision: GO WITH MONITORING — test with real data before a full launch.**
+**Final Decision: GO WITH MONITORING   test with real data before a full launch.**
