@@ -13,14 +13,14 @@ To check if a new business idea improves customer retention and revenue without 
 
 - Customer retention increased by 5.05 percentage points.
 - Revenue per visit increased by ₹59.13.
-- No major change in no-show rate was found.
+- No major change in no show rate was found.
 - Both groups passed the randomisation checks.
 
 **DiD Analysis (22 simulated outlets)**
 
 - Retention increased by 3.31 percentage points.
 - Revenue per visit increased by ₹77.71.
-- No-show rate decreased by 1.98 percentage points.
+- No show rate decreased by 1.98 percentage points.
 
 **Other Checks**
 
